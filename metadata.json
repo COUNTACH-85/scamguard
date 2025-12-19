@@ -1,0 +1,5 @@
+{
+  "name": "Copy of ScamGuard",
+  "description": "AI-Powered cybersecurity platform detecting fake internships and job scams using Gemini 2.5 and Google Search Grounding.",
+  "requestFramePermissions": []
+}
