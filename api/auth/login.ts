@@ -1,6 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { getDb } from '../lib/mongodb';
-import { hashPassword, generateToken } from '../lib/auth';
+import { getDb } from '../lib/mongodb.js';
+import { hashPassword, generateToken } from '../lib/auth.js';
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   // Enable CORS
