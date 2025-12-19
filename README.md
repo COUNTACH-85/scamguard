@@ -2,7 +2,7 @@
 
 **Innerve X Hackathon - Cybersecurity Track Submission**
 
-ScamGuard is a robust, full-stack prototype designed to protect students from fake internships, job scams, and fraudulent recruitment schemes. It uses Google's Gemini 2.5 Flash AI model with Search Grounding to verify company existence and analyze text patterns in real-time.
+ScamGuard is a robust, full-stack prototype designed to protect students from fake internships, job scams, and fraudulent recruitment schemes. It uses Google's Gemini 2.5 Flash AI model with Search Grounding to verify company existence and analyze text patterns in real-Time.
 
 ## 🚀 Key Features
 
